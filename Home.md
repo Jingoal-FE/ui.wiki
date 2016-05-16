@@ -265,22 +265,22 @@ const content = (
 
 	```js
 	// bad
-	React.createClass({
+	class MyInput extends React.Component{
 	  _onClickSubmit() {
 	    // do stuff
 	  }
 
 	  // other stuff
-	});
+	}
 
 	// good
-	React.createClass({
+	class MyInput extends React.Component{
 	  onClickSubmit() {
 	    // do stuff
 	  }
 
 	  // other stuff
-	});
+	};
 	```
 - 按照生命周期组顺序织组件的方法、属性；
 - 方法（属性）之间空一行；
