@@ -5,6 +5,8 @@
 
 - 每个文件只包含的一个 React 组件（联系紧密的组件可以使用「命名空间的形式」）。
 - 始终使用 JSX 语法，不要使用 `React.createElement` 创建 ReactElement，以提高编写速度、可读性、可维护性（没有 JSX 转换的特殊场景例外，如在 `console` 中测试组件）。
+- 使用ES6的extends继承React.Component来定义组件，而不要使用React.createClass。
+- 不要使用mixin，如果需要，考虑使用高阶组件的方式。
 - 使用 **ES6**。
 
 ## 命名规范
@@ -290,59 +292,3 @@ const content = (
 - 方法（属性）之间空一行；
 - `.render()` 方法始终放在最后；
 - 自定义方法 React API 方法之后、`.render()` 之前。
-	
-
-	```js
-	// React 组件中按照以下顺序组织代码
-	React.createClass({  
-	  displayName: '',
-	  
-	  mixins: [],
-	  
-	  statics: {},
-	  
-	  propTypes: {},
-	  
-	  getDefaultProps() {
-	    // ...
-	  },
-	  
-	  getInitialState() {
-	    // do something
-	  },
-	  
-	  componentWillMount() {
-	  	// do something
-	  },
-	  
-	  componentDidMount() {
-	    // do something: add DOM event listener, etc.
-	  },
-	  
-	  componentWillReceiveProps() {
-	  },
-	  
-	  shouldComponentUpdate() {},
-	  
-	  componentWillUpdate() {},
-	  
-	  componentDidUpdate() {},
-	  
-	  componentWillUnmount() {
-	  	// do something: remove DOM event listener. etc.
-	  },
-	  
-	  // clickHandlers or eventHandlers like onClickSubmit() or onChangeDescription()
-	  handleClick() {
-	    // ...
-	  },
-	  
-	  // getter methods for render like getSelectReason() or getFooterContent()
-	  
-	  // Optional render methods like renderNavigation() or renderProfilePicture()
-	  
-	  render() {
-	    // ...
-	  }
-	});
-	```
