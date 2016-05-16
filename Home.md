@@ -3,7 +3,7 @@
 
 ## 基本规范
 
-- 每个文件只包含的一个 React 组件（联系紧密的组件可以使用「命名空间的形式」）。
+- 每个文件只包含的一个 React 组件
 - 始终使用 JSX 语法，不要使用 `React.createElement` 创建 ReactElement，以提高编写速度、可读性、可维护性（没有 JSX 转换的特殊场景例外，如在 `console` 中测试组件）。
 - 使用ES6的extends继承React.Component来定义组件，而不要使用React.createClass。
 - 不要使用mixin，如果需要，考虑使用高阶组件的方式。
