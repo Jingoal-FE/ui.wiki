@@ -22,6 +22,7 @@
 export default class Input extends React.Component {
   // ...
 }
+```
 
 ### 属性命名
 
