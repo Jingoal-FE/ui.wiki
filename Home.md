@@ -24,9 +24,9 @@
 	```
 - **引用命名**：React 组件使用**大驼峰命名法**，HTML 标签、组件实例使用**小驼峰命名法**；
 
-	import { Input } from './Input'
+		import { Input } from './Input'
 
-	ReactDom.render(<input />,  mountNode);
+		ReactDom.render(<input />,  mountNode);
 
 ### 属性命名
 
