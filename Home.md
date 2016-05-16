@@ -15,15 +15,13 @@
 - **文件名**：使用**大驼峰命名法**，如 `MyComponent.js`；
 - **组件命名**：组件名称和文件名一致，如 `MyComponent.js` 里的组件名应该是 `MyComponent`；一个目录的根组件使用 `index.js` 命名，以目录名称作为组件名称；
 
-	```js
-	// Use the filename as the component name
-	
-	// file contents
-	export default class Input extends React.Component {
-	  // ...
-	}
+```js
+// Use the filename as the component name
 
-	
+// file contents
+export default class Input extends React.Component {
+  // ...
+}
 
 ### 属性命名
 
